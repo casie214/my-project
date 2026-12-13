@@ -50,7 +50,7 @@
   padding-right: max(1rem, calc((100% - var(--max-width)) / 2 + 1rem));
   padding-left: max(1rem, calc((100% - var(--max-width)) / 2 + 1rem));
   /* background-color: #000; */
-  background-image: url("assets/review-background.jpg");
+  background-image: url("assets1/review-background.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -211,7 +211,7 @@ body {
   scroll-margin-top: 0;
   padding: 6rem max(1rem, calc((100% - var(--max-width)) / 2 + 1rem)) 5rem;
   background-color: #000;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.72)), url("assets/introduction-background.jpeg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.62), rgba(0, 0, 0, 0.72)), url("assets1/introduction-background.jpeg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -310,7 +310,7 @@ body {
 .header {
   position: relative;
   min-height: 100vh;
-  background-image: url("assets/header.jpg");
+  background-image: url("assets1/header.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -344,7 +344,7 @@ body {
       rgba(249, 249, 249, 0.82),
       var(--secondary-color)
     ),
-    url("assets/header.jpg");
+    url("assets1/header.jpg");
   background-position: center bottom;
   background-size: cover;
   pointer-events: none;
@@ -860,7 +860,7 @@ html {
 
 .tour {
   margin-bottom: 2rem;
-  background-image: url("assets/background-video.jpg");
+  background-image: url("assets1/background-video.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1119,7 +1119,7 @@ html {
 }
 
 .subscribe {
-  background-image: url("assets/mai-chau-vietnam-fb.jpg");
+  background-image: url("assets1/mai-chau-vietnam-fb.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
